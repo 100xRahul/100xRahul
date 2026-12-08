@@ -5,7 +5,7 @@
       "additions": 3259,
       "commits": 22,
       "deletions": 1871,
-      "head_oid": "4a726b9d49520a6f76fae4ca004a4af47c52dc93"
+      "head_oid": "4f3958e125cd9463f97b6d08de734c35b1f819d9"
     },
     "100xRahul/AIpaper": {
       "additions": 32346,
@@ -91,12 +91,6 @@
       "deletions": 0,
       "head_oid": "fc516be988e8965d5526e6c205a15eb0fd545ed3"
     },
-    "100xRahul/aws-projects": {
-      "additions": 704,
-      "commits": 8,
-      "deletions": 36,
-      "head_oid": "8f1d2febb5a9eaf80cd920dee20656f505edcb94"
-    },
     "100xRahul/biometric-attendance-server-nodejs": {
       "additions": 1349,
       "commits": 6,
@@ -163,12 +157,6 @@
       "deletions": 172,
       "head_oid": "f1fd16967302bd4a77c88649b97098465239137a"
     },
-    "100xRahul/gec-second-year": {
-      "additions": 0,
-      "commits": 0,
-      "deletions": 0,
-      "head_oid": "1ff3689b935c36f0027422c901c0e81c4bcf99e4"
-    },
     "100xRahul/github-final-project": {
       "additions": 0,
       "commits": 0,
@@ -180,6 +168,12 @@
       "commits": 4,
       "deletions": 97,
       "head_oid": "ac177c6217e412e704d2dbeb37ce55c22e3e4df5"
+    },
+    "100xRahul/goa-land-records-api": {
+      "additions": 43719,
+      "commits": 23,
+      "deletions": 2398,
+      "head_oid": "526f18f6cfe7fa7faf4a683af944da33f75badf0"
     },
     "100xRahul/h2s": {
       "additions": 1099,
@@ -204,18 +198,6 @@
       "commits": 2,
       "deletions": 1,
       "head_oid": "7a12a5c9da6db544273b9b1adeee7bd1ee29af67"
-    },
-    "100xRahul/learning-go": {
-      "additions": 78,
-      "commits": 1,
-      "deletions": 0,
-      "head_oid": "b115c1c9826a706b132e0c8a9d0409e5990640da"
-    },
-    "100xRahul/learning-rust": {
-      "additions": 71,
-      "commits": 1,
-      "deletions": 0,
-      "head_oid": "bd6af8cdbeb7a454e8170afebefe227d43b59553"
     },
     "100xRahul/letschess": {
       "additions": 5517,
@@ -282,6 +264,12 @@
       "commits": 0,
       "deletions": 0,
       "head_oid": "b1687ddc318c3e033eb0de9397b333ae8e8c011d"
+    },
+    "100xRahul/routecast": {
+      "additions": 151128,
+      "commits": 202,
+      "deletions": 15014,
+      "head_oid": "1a2791b529ebd97d70fc381d661f297f0aad3b8f"
     },
     "100xRahul/scammersbait": {
       "additions": 926,
@@ -351,5 +339,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-07T08:15:04"
+  "updated_at": "2026-12-08T02:26:35"
 }
